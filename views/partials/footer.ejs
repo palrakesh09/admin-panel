@@ -1,0 +1,13 @@
+<footer class="bg-gray-900 text-white text-center p-4 mt-10">
+  <p>© 2026 Blog App</p>
+</footer>
+
+<script>
+  setTimeout(() => {
+    document.querySelectorAll(".flash-msg").forEach(el => {
+      el.style.transition = "0.5s";
+      el.style.opacity = "0";
+      setTimeout(() => el.remove(), 500);
+    });
+  }, 3000);
+</script>
